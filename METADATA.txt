@@ -1,0 +1,32 @@
+arXiv metadata for: Four Kuramoto oscillators can be chaotic: a computer-assisted proof. Plain text; paste field by field.
+
+Title:
+Four Kuramoto oscillators can be chaotic: a computer-assisted proof
+
+Authors:
+Kevin P. O'Keeffe
+
+Affiliation:
+Starling Research Institute, Seattle, WA 98112, USA
+
+Abstract:
+(paste ABSTRACT.txt; 1180 characters, limit 1,920; no TeX)
+
+Comments:
+12 pages, 6 figures, 3 tables. Computer-assisted proof verified by two independent interval-arithmetic programs (purpose-built zonotope integrator and CAPD 6.1). Code, exact parallelogram data, and expected logs at https://github.com/Khev/kuramoto-n4-chaos (Zenodo DOI 10.5281/zenodo.25604784).
+
+Primary category:
+nlin.CD (Chaotic Dynamics)
+
+Cross-lists:
+math.DS (Dynamical Systems)
+nlin.AO (Adaptation and Self-Organizing Systems)
+
+License:
+CC BY 4.0 (Creative Commons Attribution 4.0 International) for the manuscript; GNU GPL v3.0 for the verification code
+
+MSC class (optional):
+37D45 (primary), 34C15, 37B10, 65G20
+
+Journal-ref / DOI / Report-no:
+(leave blank)

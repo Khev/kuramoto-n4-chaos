@@ -1,0 +1,12 @@
+Licensing for "Four Kuramoto oscillators can be chaotic: a computer-assisted proof"
+Copyright (c) 2026 Kevin P. O'Keeffe
+
+1. Manuscript, figures, and metadata (main_n4_chaos.pdf, submission_n4_chaos.tar.gz,
+   README.md, ABSTRACT.txt, METADATA.txt, CITATION.cff):
+   Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+   https://creativecommons.org/licenses/by/4.0/
+
+2. Verification code, scripts, and data (code/):
+   Licensed under the GNU General Public License v3.0 (GPL-3.0), which is compatible
+   with the CAPD library (GPL-licensed). See code/LICENSE for the full license text.
+   https://www.gnu.org/licenses/gpl-3.0.en.html

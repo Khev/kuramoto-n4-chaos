@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this paper or its verification code, please cite it as below."
+type: software
+title: "Four Kuramoto oscillators can be chaotic: a computer-assisted proof"
+authors:
+  - family-names: "O'Keeffe"
+    given-names: "Kevin P."
+    affiliation: "Starling Research Institute, Seattle, WA 98112, USA"
+    email: "kevin.p.okeeffe@gmail.com"
+repository-code: "https://github.com/Khev/kuramoto-n4-chaos"
+doi: "10.5281/zenodo.25604784"
+license: GPL-3.0
+keywords:
+  - Kuramoto model
+  - chaos
+  - computer-assisted proof
+  - horseshoes
+  - covering relations
+  - interval arithmetic
+date-released: "2026-12-24"

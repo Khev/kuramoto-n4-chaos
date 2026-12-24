@@ -1,0 +1,3 @@
+STATIC disjoint PASS sets=16 pairs=120 min_gap=0.000207137 at H-2 / sH4
+STATIC sigma-data (exact string swap) PASS
+STATIC (x-1)^2 x^14 at 1.23 = [0.959682, 0.959682] (<1 => rho>1.23) PASS; log(1.23)=[0.207014, 0.207014]; log(1.23)/12.782=[0.0161958, 0.0161958] PASS

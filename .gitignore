@@ -1,0 +1,24 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*Notes.bib
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Compiled C++ binaries and run outputs
+code/zonotope/certify
+code/zonotope/certify_padded
+code/capd/capd_check
+code/capd/out/
+
+# Keep the archived expected verification logs
+!code/expected/**/*.log

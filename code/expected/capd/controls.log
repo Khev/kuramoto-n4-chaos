@@ -1,0 +1,6 @@
+[H1 too thin, true max s 1.10: (iii)] expect FAIL: COVER H0 => H1 FAIL shift=(0,1) i=0.672304 ii=1.48749 iii=0.00056521 uL=[-2.82951,-2.77362] uR=[2.48749,4.50215] T=[11.2827665,11.3197703] p2dot_start=0.604548 p2dot_cross=0.606482 boxes2D=4
+[H1 a bit thinner, true max s 0.92] expect PASS: COVER H0 => H1 PASS shift=(0,1) i=0.72692 ii=1.48749 iii=0.0124442 uL=[-2.82951,-2.77362] uR=[2.48749,4.50215] T=[11.2827665,11.3197703] p2dot_start=0.604548 p2dot_cross=0.606482 boxes2D=416
+[H1 too wide, image edges inside: (ii)] expect FAIL: COVER H0 => H1 FAIL shift=(0,1) i=0.0419 ii=0.0983288 iii=0.00245252 uL=[0,0] uR=[1.09833,1.13445] T=[11.2894435,11.3198342] p2dot_start=0.602482 p2dot_cross=0.584567 boxes2D=52 boxes1D=34 f
+[relation not in graph N1=>H1] expect FAIL: COVER N1 => H1 FAIL shift=(0,1) i=1e+300 ii=1304.61 iii=1e+300 uL=[1323.65,1324.75] uR=[1305.61,1306.69] T=[12.438406,12.4478713] p2dot_start=0.600485 p2dot_cross=0.614196 boxes2D=4 boxes1D=
+[relation not in graph H-2=>N1] expect FAIL: COVER H-2 => N1 FAIL shift=(1,1) i=1e+300 ii=21.4999 iii=1e+300 uL=[-70.5955,-69.1125] uR=[-24.0255,-22.4999] T=[12.419386,12.4368104] p2dot_start=0.600445 p2dot_cross=0.610156 boxes2D=8 box
+[H-2 moved onto N1: disjointness] expect FAIL: STATIC disjoint FAIL sets=16 pairs=120 min_gap=-0.000709067 at N1 / H-2
